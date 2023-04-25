@@ -6,6 +6,9 @@ Navigate to the MoDNS Server at `<ip_address>/manage` and log in.
 
 The web interface has 5 pages:
 [Dashboard](Web-Interface/#dashboard)
+[Dashboard](Web-Interface/#dashboard)
+[Dashboard](Web-Interface/#dashboard)
+[Dashboard](Web-Interface/#dashboard)
 
 ## Pages
 
