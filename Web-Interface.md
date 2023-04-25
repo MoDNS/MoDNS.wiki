@@ -15,11 +15,27 @@ The web interface has 5 pages:
 
 ### Dashboard
 
+The Dashboard is the main view of the MoDNS Web Server. It allows users to view any data sent by their plugins in the form of graphs and tables.
+
+#### Plugin and Dashboard Integration
+
+Plugins will implement functions that take in a `key` and return some data.
+
+##### Dashboard Data Functions
+
+##### Dashboard Data Formats
+
 #### Adding Components
+
+Use the `Edit` Button to start adding components to the Dashboard.
+
+A dialog will appear asking what type of component you want to add
 
 #### Editing Components
 
 #### Deleting Components
+
+
 
 
 ### Plugins
