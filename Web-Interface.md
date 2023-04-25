@@ -5,7 +5,7 @@ The Front-End web interface is designed to allow the administrator to easily man
 Navigate to the MoDNS Server at `<ip_address>/manage` and log in.
 
 The web interface has 5 pages:
-[Dashboard](Web-Interface/_edit#dashboard)
+[Dashboard](Web-Interface/#dashboard)
 
 ## Pages
 
