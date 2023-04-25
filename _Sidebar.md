@@ -1,3 +1,0 @@
-# MoDNS
-
-[Plugins](/creating-plugins)
